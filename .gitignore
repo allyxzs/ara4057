@@ -1,0 +1,30 @@
+# Crystal
+/lib/
+/bin/
+.crystal/
+*.dwarf
+
+# Node
+node_modules/
+
+# Editors and OS
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Local output
+coverage/
+dist/
+
+
+
+
+
+
+
+
+
+
+
+
